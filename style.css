@@ -1,0 +1,190 @@
+body{
+    margin: 0px;
+    padding: 0px; 
+    background-image: linear-gradient(to bottom right, #895e89, #87a5b1);
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+     justify-content: center;
+    align-items: center;
+   
+    
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    letter-spacing: 1px;
+}
+
+h1{
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    text-shadow: 
+    3px 3px 6px rgba(106, 0, 118, 0.597),
+    -3px -3px 6px rgba(74, 3, 87, 0.5);;
+}
+.main-div{
+      color: #e8d1f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px ;
+    background-color: #855c8a;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    gap:10px;
+    margin: 10px;
+ 
+  border: 2px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 
+    3px 3px 6px rgba(102, 126, 234, 0.1),
+    -3px -3px 6px rgba(255, 255, 255, 0.15);
+}
+.in_btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    
+    width: 100%;
+    max-width: 400px;
+}
+input{
+    padding: 5px;
+    border:1px solid #756893;
+    border-radius: 5px;
+      width: 100%;
+    max-width: 300px;
+     outline: none;
+     min-height: 30px;
+}
+.in_btn button{
+    color: rgb(255, 255, 255);
+    background:  linear-gradient(to bottom right, #470247, #8d4d8d);
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: all .5s ease;
+      width: 100%;
+    max-width: 150px;
+    box-shadow: 2px 3px 5px gray;
+     min-height: 30px;
+}
+button:hover{
+    background-color: #412641;
+    box-shadow: 
+    3px 3px 6px rgba(81, 0, 97, 0.5),
+    -3px -3px 6px rgba(255, 255, 255, 0.2);
+}
+.tasks{
+    
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  width: 100%;
+  max-width: 400px;
+   max-height: 300px;  
+    overflow-y: auto;  
+    margin-top: 10px;
+    padding-right: 5px;  
+     scroll-behavior: smooth;
+/*     
+    mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent); */
+}
+
+.task{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ background: linear-gradient(to bottom right, #3c6170, #642864);
+  color: #fff;
+   padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: all .5s ease;
+      width: 100%;
+    max-width: 400px;
+    box-shadow: 2px 3px 5px rgb(127, 102, 129);
+     transition: 0.3s;
+      background: rgba(255, 255, 255, 0.163); 
+  backdrop-filter: blur(2px);
+
+   
+
+
+}
+.tasks::-webkit-scrollbar {
+    width: 6px;
+}
+
+.tasks::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.tasks::-webkit-scrollbar-thumb {
+    background: #8f5c8f;
+    border-radius: 10px;
+}
+
+.task:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.btns{
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:5px;
+}
+
+.btns button{
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    background-color: white;
+    padding: 2px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    transition: all .5s ease;
+      width: 100%;
+    max-width: 150px;
+     height: 100%;
+    max-height: 150px;
+    
+}
+.btns img{
+  width: 100%;
+  max-width: 20px;
+}
+
+.done-task {
+    text-decoration: line-through;
+    color: rgb(231, 226, 226);
+    opacity: 0.6;
+}
+
+
+.done-task {
+    text-decoration: line-through;
+    color: rgb(255, 255, 255);
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+
+.task.done-animate {
+    transform: scale(1.03);
+    transition: 0.2s;
+}
