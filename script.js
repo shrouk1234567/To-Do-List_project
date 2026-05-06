@@ -75,3 +75,13 @@ window.onload = function () {
         displayTasks();
     }
 };
+
+// dark mode
+document.getElementById("toggleMode").onclick=function(){
+    document.body.classList.toggle("dark");
+};
+
+// enter
+input.addEventListener("keypress",e=>{
+    if(e.key==="Enter") addTasks();
+});
